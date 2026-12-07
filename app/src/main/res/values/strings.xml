@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">Agenda</string>
+    <string name="title_main">Agenda</string>
+    <string name="total_contactos">Total contactos: %1$d</string>
+    <string name="ultimo_contacto_label">Último añadido: %1$s</string>
+    <string name="ultimo_contacto_ninguno">Ninguno</string>
+    <string name="solo_favoritos">Solo favoritos</string>
+    <string name="ordenar_az">A-Z</string>
+    <string name="btn_add_contacto">Añadir contacto</string>
+    <string name="sin_contactos">No hay contactos para mostrar</string>
+    <string name="cargando">Cargando datos...</string>
+    <string name="buscar_hint">Buscar por nombre...</string>
+    <string name="btn_buscar">Buscar</string>
+
+    <!-- Menú de Opciones -->
+    <string name="menu_ajustes">Ajustes</string>
+    <string name="menu_ordenar_nombre">Ordenar por Nombre</string>
+    <string name="menu_ordenar_categoria">Ordenar por Categoría</string>
+
+    <!-- Formulario y Categorías -->
+    <string name="title_form_nuevo">Nuevo contacto</string>
+    <string name="title_form_editar">Editar contacto</string>
+    <string name="label_nombre">Nombre *</string>
+    <string name="label_telefono">Teléfono (9 dígitos) *</string>
+    <string name="label_email">Email (opcional)</string>
+    <string name="label_categoria">Categoría</string>
+    <string name="label_notas">Notas (opcional)</string>
+    <string name="label_favorito">Marcar como favorito</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_cancelar">Cancelar</string>
+
+    <!-- Categorías predefinidas -->
+    <string-array name="categorias_array">
+        <item>Amigos</item>
+        <item>Trabajo</item>
+        <item>Familia</item>
+        <item>Otros</item>
+    </string-array>
+
+    <!-- Pantalla de Detalle -->
+    <string name="title_detalle">Detalle del Contacto</string>
+    <string name="btn_llamar">Llamar</string>
+    <string name="btn_correo">Enviar Email</string>
+    <string name="btn_editar">Editar</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="sin_email">Sin correo electrónico</string>
+    <string name="sin_notas">Sin notas adicionales</string>
+
+    <!-- Pantalla de Ajustes -->
+    <string name="title_ajustes">Ajustes de la Agenda</string>
+    <string name="label_orden_defecto">Ordenación por defecto de la lista</string>
+    <string name="orden_nombre">Por Nombre</string>
+    <string name="orden_categoria">Por Categoría</string>
+    <string name="label_confirmacion_borrado">Confirmación de eliminación</string>
+    <string name="switch_confirmar_borrado">Pedir confirmación antes de eliminar</string>
+
+    <!-- Validaciones y Errores -->
+    <string name="error_nombre_vacio">El nombre no puede estar vacío</string>
+    <string name="error_telefono_invalido">El teléfono debe tener 9 dígitos numéricos</string>
+    <string name="error_email_invalido">Formato de email no válido</string>
+
+    <!-- Diálogos e Intents -->
+    <string name="dialog_eliminar_titulo">Eliminar contacto</string>
+    <string name="dialog_eliminar_mensaje">¿Deseas eliminar a %1$s de tu agenda?</string>
+    <string name="dialog_eliminar_confirmar">Eliminar</string>
+    <string name="dialog_cancelar">Cancelar</string>
+    <string name="contacto_eliminado">Contacto eliminado correctamente</string>
+    <string name="contacto_guardado">Contacto guardado correctamente</string>
+    <string name="error_abrir_marcador">No hay aplicación disponible para realizar llamadas</string>
+    <string name="error_abrir_email">No hay aplicación disponible para enviar correos</string>
+</resources>

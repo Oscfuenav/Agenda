@@ -1,0 +1,38 @@
+name: Integracion Continua — MiAgenda 2.0
+
+on:
+  push:
+    branches: [ "main", "master", "feature/*" ]
+  pull_request:
+    branches: [ "main", "master" ]
+
+jobs:
+  test_and_build:
+    name: Compilar y Ejecutar Pruebas
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar Código del Repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+          cache: 'gradle'
+
+      - name: Permisos de Ejecución para Gradle Wrapper
+        run: chmod +x gradlew
+
+      - name: Ejecutar Pruebas Unitarias Automatizadas
+        run: ./gradlew testDebugUnitTest
+
+      - name: Compilar APK de Depuración (assembleDebug)
+        run: ./gradlew assembleDebug
+
+      - name: Guardar APK generado como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
